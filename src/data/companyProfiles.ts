@@ -26,6 +26,7 @@ export const companyProfiles: CompanyProfile[] = [
   {id: 'zoox', name: 'Zoox', accent: '#8f6bd6', raceRank: 23},
   {id: 'wayve', name: 'Wayve', accent: '#2fb7b5', raceRank: 24},
   {id: 'nvidia', name: 'NVIDIA', accent: '#76b900', logoMark: 'nvidia', raceRank: 25},
+  {id: 'amazon', name: 'Amazon', accent: '#ff9900', raceRank: 8},
   {id: 'midjourney', name: 'Midjourney', accent: '#c0537a', raceRank: 30},
   {id: 'stability-ai', name: 'Stability AI', accent: '#6b8e4e', raceRank: 31},
   {id: 'suno', name: 'Suno', accent: '#e08a3c', raceRank: 31.5},

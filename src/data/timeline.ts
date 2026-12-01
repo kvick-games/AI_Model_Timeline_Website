@@ -1534,6 +1534,26 @@ export const companies: CompanyRecord[] = [
     ],
   }),
   defineCompany({
+    profileId: 'amazon',
+    productLines: [
+      defineProductLine({
+        id: 'ergo-models',
+        label: 'Ergo',
+        shortLabel: 'Ergo',
+        classId: 'open-source-llms',
+        defaultPresets: ['llms', 'open-source'],
+        releases: [
+          {
+            name: 'Ergo',
+            date: '2026-12-01',
+            articleSlug: 'amazon-ergo',
+            tags: ['ai-race-core', 'major-release', 'open-weight'],
+          },
+        ],
+      }),
+    ],
+  }),
+  defineCompany({
     profileId: 'midjourney',
     productLines: [
       defineProductLine({
@@ -1961,6 +1981,17 @@ export const companies: CompanyRecord[] = [
         defaultPresets: ['image-generation'],
         releases: [
           {name: 'Seedream 5.0 Pro', date: '2026-07-08', articleSlug: 'seedream-5-0-pro', tags: ['major-release']},
+        ],
+      }),
+      defineProductLine({
+        id: 'seed-audio',
+        label: 'Seed Audio',
+        shortLabel: 'Audio',
+        classId: 'audio-generation',
+        defaultPresets: ['audio-generation'],
+        releases: [
+          {name: 'Seed Audio 1.0', date: '2026-07-20', articleSlug: 'seed-audio-1-0', tags: ['major-release', 'landmark-release']},
+          {name: 'Seed Audio 1.5', date: '2026-11-30', articleSlug: 'seed-audio-1-5', tags: ['major-release']},
         ],
       }),
     ],
