@@ -795,6 +795,7 @@ export const companies: CompanyRecord[] = [
           {name: 'Gemini 3.5 Live Translate', date: '2026-06-09', tags: ['major-release']},
           {name: 'Gemini 3.8 Flash TTS', date: '2026-09-23', articleSlug: 'gemini-3-8-flash-tts', tags: ['ai-race-core', 'major-release']},
           {name: 'Gemini 3.8 Flash-Lite TTS', date: '2026-09-23', articleSlug: 'gemini-3-8-flash-lite-tts', tags: ['ai-race-core', 'major-release']},
+          {name: 'Gemini 4 Live', date: '2026-12-02', articleSlug: 'gemini-4-live', tags: ['ai-race-core', 'major-release']},
         ],
       }),
       defineProductLine({
@@ -1548,6 +1549,26 @@ export const companies: CompanyRecord[] = [
             date: '2026-12-01',
             articleSlug: 'amazon-ergo',
             tags: ['ai-race-core', 'major-release', 'open-weight'],
+          },
+        ],
+      }),
+    ],
+  }),
+  defineCompany({
+    profileId: 'minimax',
+    productLines: [
+      defineProductLine({
+        id: 'minimax-models',
+        label: 'MiniMax models',
+        shortLabel: 'MiniMax',
+        classId: 'open-source-llms',
+        defaultPresets: ['llms', 'open-source'],
+        releases: [
+          {
+            name: 'MiniMax M4',
+            date: '2026-12-03',
+            articleSlug: 'minimax-m4',
+            tags: ['ai-race-core', 'major-release'],
           },
         ],
       }),
