@@ -1677,6 +1677,12 @@ export const companies: CompanyRecord[] = [
             articleSlug: 'flux-3-image',
             tags: ['major-release'],
           },
+          {
+            name: 'FLUX 3.1 Image',
+            date: '2026-12-03',
+            articleSlug: 'flux-3-1-image',
+            tags: ['major-release'],
+          },
         ],
       }),
     ],
