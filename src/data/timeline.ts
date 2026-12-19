@@ -1957,6 +1957,16 @@ export const companies: CompanyRecord[] = [
         ],
       }),
       defineProductLine({
+        id: 'meta-muse-glimmer',
+        label: 'Muse Glimmer',
+        shortLabel: 'Glimmer',
+        classId: 'open-source-llms',
+        defaultPresets: ['llms', 'open-source'],
+        releases: [
+          {name: 'Muse Glimmer 1.5', date: '2026-12-18', articleSlug: 'muse-glimmer-1-5', tags: ['major-release', 'open-weight']},
+        ],
+      }),
+      defineProductLine({
         id: 'meta-jepa-world-models',
         label: 'JEPA world models',
         shortLabel: 'V-JEPA',
@@ -1981,6 +1991,16 @@ export const companies: CompanyRecord[] = [
         releases: [
           {name: 'Cosmos WFMs', date: '2025-01-06', eventType: 'research-release', tags: ['major-release', 'open-weight']},
           {name: 'Cosmos 3', date: '2026-06-01', eventType: 'research-release', tags: ['major-release', 'open-weight']},
+        ],
+      }),
+      defineProductLine({
+        id: 'nvidia-nemotron',
+        label: 'Nemotron models',
+        shortLabel: 'Nemotron',
+        classId: 'open-source-llms',
+        defaultPresets: ['llms', 'open-source'],
+        releases: [
+          {name: 'Nemotron-Labs Cascade-3', date: '2026-12-18', articleSlug: 'nemotron-labs-cascade-3', tags: ['major-release', 'open-weight']},
         ],
       }),
     ],
