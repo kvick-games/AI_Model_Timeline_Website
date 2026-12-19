@@ -780,6 +780,7 @@ export const companies: CompanyRecord[] = [
           {name: 'Gemini 4 Argon', date: '2026-10-13', articleSlug: 'gemini-4-argon', tags: ['ai-race-core', 'major-release']},
           {name: 'Gemini 4 Carbon', date: '2026-11-10', articleSlug: 'gemini-4-carbon', tags: ['ai-race-core', 'major-release']},
           {name: 'Gemini 4 Neon', date: '2026-11-18', articleSlug: 'gemini-4-neon', tags: ['ai-race-core', 'major-release']},
+          {name: 'Gemini Helium', date: '2026-12-18', articleSlug: 'gemini-helium', tags: ['ai-race-core', 'major-release']},
         ],
       }),
       defineProductLine({
@@ -1998,6 +1999,7 @@ export const companies: CompanyRecord[] = [
           {name: 'Seedance 1.0', date: '2025-06-11'},
           {name: 'Seedance 1.5 Pro', date: '2025-12-16'},
           {name: 'Seedance 2.0', date: '2026-02-12', articleSlug: 'seedance-2-0', tags: ['major-release', 'landmark-release']},
+          {name: 'Seedance 2.6', date: '2026-12-18', articleSlug: 'seedance-2-6', tags: ['major-release']},
         ],
       }),
       defineProductLine({
