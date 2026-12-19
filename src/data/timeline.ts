@@ -600,6 +600,7 @@ export const companies: CompanyRecord[] = [
           {name: 'GPT-6.1 Terra', date: '2026-10-26', articleSlug: 'gpt-6-1-terra', tags: ['ai-race-core', 'major-release']},
           {name: 'GPT-6.2 Astra', date: '2026-11-17', articleSlug: 'gpt-6-2-astra', tags: ['ai-race-core', 'major-release']},
           {name: 'GPT-6.2 Sol', date: '2026-11-17', articleSlug: 'gpt-6-2-sol', tags: ['ai-race-core', 'major-release']},
+          {name: 'GPT-6.3 Astra', date: '2026-12-11', articleSlug: 'gpt-6-3-astra', tags: ['ai-race-core', 'major-release']},
         ],
       }),
       defineProductLine({
@@ -624,6 +625,7 @@ export const companies: CompanyRecord[] = [
           {name: 'gpt-realtime', date: '2025-08-28', tags: ['major-release']},
           {name: 'GPT-Realtime-2 / Translate / Whisper', date: '2026-05-07', tags: ['major-release']},
           {name: 'GPT-Live', date: '2026-07-08', tags: ['ai-race-core', 'landmark-release']},
+          {name: 'GPT-Live-1.2', date: '2026-12-18', articleSlug: 'gpt-live-1-2', tags: ['ai-race-core', 'major-release']},
         ],
       }),
       defineProductLine({
@@ -836,6 +838,16 @@ export const companies: CompanyRecord[] = [
           {name: 'Veo 2', date: '2024-12-16'},
           {name: 'Veo 3', date: '2025-05-20', tags: ['landmark-release']},
           {name: 'Veo 3.1', date: '2025-10-15'},
+        ],
+      }),
+      defineProductLine({
+        id: 'google-lyria',
+        label: 'Lyria music',
+        shortLabel: 'Lyria',
+        classId: 'audio-generation',
+        defaultPresets: ['audio-generation'],
+        releases: [
+          {name: 'Lyria 4', date: '2026-12-15', articleSlug: 'lyria-4', tags: ['major-release']},
         ],
       }),
       defineProductLine({
@@ -1922,6 +1934,26 @@ export const companies: CompanyRecord[] = [
             articleSlug: 'muse-wonder-full',
             tags: ['ai-race-core', 'major-release'],
           },
+        ],
+      }),
+      defineProductLine({
+        id: 'meta-muse-image',
+        label: 'Muse image',
+        shortLabel: 'Muse Image',
+        classId: 'image-generation',
+        defaultPresets: ['image-generation'],
+        releases: [
+          {name: 'Muse Image 2', date: '2026-12-16', articleSlug: 'muse-image-2', tags: ['major-release']},
+        ],
+      }),
+      defineProductLine({
+        id: 'meta-muse-video',
+        label: 'Muse video',
+        shortLabel: 'Muse Video',
+        classId: 'video-generation',
+        defaultPresets: ['video-generation'],
+        releases: [
+          {name: 'Muse Video 2', date: '2026-12-16', articleSlug: 'muse-video-2', tags: ['major-release']},
         ],
       }),
       defineProductLine({
